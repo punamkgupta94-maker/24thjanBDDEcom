@@ -6,3 +6,7 @@ Feature: Admin login
 
 
 
+Scenario: Admin login test
+  Given test1
+  When test1
+  Then test1
